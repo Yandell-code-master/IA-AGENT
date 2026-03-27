@@ -1,0 +1,35 @@
+{
+  "name": "my-ai-agent",
+  "version": "1.0.0",
+  "description": "CLI AI Agent with MCP support",
+  "type": "module",
+  "main": "src/index.ts",
+  "scripts": {
+    "start": "tsx src/index.ts",
+    "agent": "tsx src/index.ts",
+    "skill:list": "tsx src/commands/skill-list.ts",
+    "build": "tsc",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": ["ai", "mcp", "cli", "agent"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.32.1",
+    "@modelcontextprotocol/sdk": "^1.28.0",
+    "@modelcontextprotocol/server-filesystem": "2026.1.14",
+    "openai": "^4.77.0",
+    "commander": "^12.1.0",
+    "inquirer": "^11.1.0",
+    "dotenv": "^16.4.5",
+    "zod": "^3.24.1"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.2",
+    "tsx": "^4.19.2",
+    "@types/node": "^22.10.2"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
